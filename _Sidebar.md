@@ -1,1 +1,0 @@
-Tecnologias Implementadas en el Proyecto
